@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Fattan Haydar Ahamad</h1>
+<h1 align="center">Hi 👋, I'm Fattan Haydar Ahmad</h1>
 <h3 align="center">A passionate developer from Indonesia</h3>
 
 
